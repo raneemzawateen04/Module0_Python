@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-num=int(input())
+num=int(input("enter the number"))
 if num ==0:
 	print('This number is both positive and negative.')
 elif num < 0:
