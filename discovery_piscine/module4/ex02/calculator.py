@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 
-num1=int(input('Give me the first number: '))
-num2=int(input('Give me the second number: '))
-print('Thank you!')
-print(f'{num1} + {num2} = {num1 + num2}')
-print(f'{num1} - {num2} = {num1 - num2}')
-print(f'{num1} / {num2} = {num1 / num2 if num2 != 0 else "undefined"}')
-print(f'{num1} * {num2} = {num1 * num2}')
+number1 = int(input("Give me the first number: "))
+number2 = int(input("Give me the second number: "))
 
+print("Thank you!")
+print(f"{number1} + {number2} = {number1 + number2}")
+print(f"{number1} - {number2} = {number1 - number2}")
+print(f"{number1} / {number2} = {number1 / number2:g}")
+print(f"{number1} * {number2} = {number1 * number2}")
