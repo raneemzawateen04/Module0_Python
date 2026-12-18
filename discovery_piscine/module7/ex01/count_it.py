@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
 
-import sys 
+import sys
 
-num_perm=len(
-sys.argv)
-if num_perm>=1:
-	print(f'parameters:{len(sys.argv)} ')
-	for parm in range (1,num_perm):
-		print(f'{parm} : {len(parm)}')
+params = sys.argv[1:]
+
+if len(params) == 0:
+    print("none")
 else:
-
-	print('nano')
-
+    print(f"parameters: {len(params)}")
+    for parm in params:
+        print(f"{parm}: {len(parm)}")
